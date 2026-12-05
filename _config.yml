@@ -1,0 +1,7 @@
+title: Davi A D Fabbro
+url: https://ddfabbro.github.io
+baseurl: ""
+description: Machine learning engineer in Tokyo working on computer vision and inference systems.
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

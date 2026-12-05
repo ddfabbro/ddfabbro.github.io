@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% seo %}
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.6/css/all.css">
+    <link rel="stylesheet" href="/assets/css/main.css">
+  </head>
+  <body>
+    <nav class="site-menu" aria-label="Main">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+      <a href="{{ '/menu/projects.html' | relative_url }}"{% if page.url == '/menu/projects.html' %} aria-current="page"{% elsif page.section == 'projects' %} aria-current="location"{% endif %}>Projects</a>
+      <a href="{{ '/menu/academic.html' | relative_url }}"{% if page.url == '/menu/academic.html' %} aria-current="page"{% endif %}>Academic</a>
+      <a href="{{ '/assets/davi-cv.pdf' | relative_url }}" download aria-label="Download CV (PDF)">CV <i class="fas fa-download" aria-hidden="true"></i></a>
+    </nav>
+    <main>
+      {{ content }}
+    </main>
+    <footer class="site-footer">
+      <nav class="footer-links" aria-label="Footer">
+        <a href="{{ '/' | relative_url }}" aria-label="Home"><i class="fas fa-home" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/ddfabbro" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+        <a href="https://github.com/ddfabbro" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+        <a href="https://stackoverflow.com/users/6327658/fabda01" aria-label="Stack Overflow"><i class="fab fa-stack-overflow" aria-hidden="true"></i></a>
+        <a href="mailto:fabda01@gmail.com" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+      </nav>
+      <p>© 2026 <a href="https://ddfabbro.github.io">Davi A. Dal Fabbro</a></p>
+      <p>The source code to generate this website is <a href="https://github.com/ddfabbro/ddfabbro.github.io">openly available on GitHub</a></p>
+    </footer>
+  </body>
+</html>
