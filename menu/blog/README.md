@@ -12,6 +12,8 @@ bundle exec jekyll serve
 
 The first command writes the posts to `menu/blog/` and extracts saved figures to `assets/images/notebooks/`. The check reports outdated files without writing them. The exporter reads the outputs already saved in the notebooks without executing their code. For a plain Markdown export outside the site, Jupyter also provides `jupyter nbconvert --to markdown notebook.ipynb`.
 
+Post dates come from the first Git commit that added each notebook. Keep the full history in both repositories when generating the Blog. A new notebook gets a date after its first commit.
+
 To add a post, save the notebook in `ipython_tutorial/my_notebooks/` or `face-registration/examples/`. Start with a Markdown cell containing only the post heading, such as `# My Post`. Add a `blog` entry to the notebook metadata.
 
 ```json

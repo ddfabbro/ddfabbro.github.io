@@ -1,0 +1,9 @@
+{%- if include.url -%}
+  {%- assign dated_post = site.pages | where: 'url', include.url | first -%}
+  {%- assign notebook_date = dated_post.date -%}
+{%- else -%}
+  {%- assign notebook_date = include.date -%}
+{%- endif -%}
+{%- if notebook_date -%}
+<p class="blog-date"><time datetime="{{ notebook_date | date: '%Y-%m-%d' }}">{{ notebook_date | date: '%-d %b %Y' }}</time></p>
+{%- endif -%}

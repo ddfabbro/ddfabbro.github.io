@@ -104,6 +104,12 @@ main pre {
   font-size: 12px;
 }
 
+.blog-date {
+  margin-top: -0.5rem;
+  color: light-dark(#666, #aaa);
+  font-size: 0.875rem;
+}
+
 /* GitHub Light colors for Rouge's Python tokens. */
 main .language-python pre {
   color-scheme: light;
