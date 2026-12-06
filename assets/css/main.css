@@ -97,6 +97,12 @@ main img {
   height: auto;
 }
 
+main pre {
+  overflow-x: auto;
+  padding: 0.75rem 1rem;
+  background: light-dark(#f5f5f5, #222);
+}
+
 main a {
   color: light-dark(#333, #c6c6c6);
   text-decoration: underline;

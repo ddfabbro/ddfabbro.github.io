@@ -2,6 +2,7 @@
 layout: default
 title: Lean Challenge ’14
 section: projects
+redirect_from: /menu/lean.html
 ---
 
 # Lean Challenge ’14

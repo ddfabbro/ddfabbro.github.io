@@ -2,6 +2,7 @@
 layout: default
 title: 3D Printing
 section: projects
+redirect_from: /menu/3dprinting.html
 ---
 
 # 3D Printing

@@ -9,7 +9,7 @@ title: Davi A D Fabbro
   <h1>Davi A D Fabbro</h1>
 </header>
 
-I’m a machine learning engineer based in Tokyo. I build computer vision systems and take them from training to production. On the model development side, I work on distributed training, experiment tracking, model evaluation, and sampling strategies for imbalanced datasets. My production ML work includes model serving, GPU inference optimization, and deployment on edge devices. Earlier in my career, I worked on industrial engineering and [Six Sigma]({{ '/menu/lean.html' | relative_url }}) projects in the oil and gas industry and applied computer vision and deep learning in fintech.
+I’m a machine learning engineer based in Tokyo. I build computer vision systems and take them from training to production. On the model development side, I work on distributed training, experiment tracking, model evaluation, and sampling strategies for imbalanced datasets. My production ML work includes model serving, GPU inference optimization, and deployment on edge devices. Earlier in my career, I worked on industrial engineering and [Six Sigma]({{ '/menu/projects/lean.html' | relative_url }}) projects in the oil and gas industry and applied computer vision and deep learning in fintech.
 
 </div>
 

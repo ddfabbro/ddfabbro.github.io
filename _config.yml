@@ -5,3 +5,4 @@ description: Machine learning engineer in Tokyo working on computer vision and i
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+  - jekyll-redirect-from
